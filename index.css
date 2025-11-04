@@ -1,0 +1,92 @@
+body {
+  background-color: #2F3E53; /* fondo exterior más claro */
+  color: white;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background-color: #1B2330; /* tarjeta más oscura */
+  padding: 40px 50px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  text-align: left;
+  max-width: 500px;
+}
+
+h1 {
+  font-size: 32px;
+  margin: 0 0 10px;
+  line-height: 1.1;
+  color: white; /* “Generate a” en blanco */
+}
+
+.highlight {
+  color: #10B981; /* “random password” en verde */
+  display: block; /* fuerza el salto de línea */
+}
+
+p {
+  color: mediumgrey;
+  margin: 10px 0 20px;
+  font-size: 15px;
+}
+
+button {
+  background-color: #4ADF86;
+  border: none;
+  padding: 10px 16px;
+  color: #1B2330;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #10B981;
+}
+
+.password-container {
+  display: flex;
+  gap: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1); /* línea sutil y sombreada */
+  padding-top: 20px;
+  margin-top: 25px;
+}
+
+.password-box {
+  background-color: #273549;
+  color: #55F991;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-family: monospace;
+  text-align: center;
+  flex: 1;
+}
+
+
+/* cajas de contraseña */
+.password-box{
+  background: var(--box-bg);
+  color: var(--neon);
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace;
+  font-size: 14px;
+  min-width: 170px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(2,6,12,0.25);
+  word-break: break-all;
+}
+
+/* Responsivo: que no se salga en pantallas pequeñas */
+@media (max-width: 640px){
+  .container{ width: 92%; padding: 28px; }
+  .title{ font-size: 28px; }
+  .highlight{ font-size: 30px; }
+  .password-box{ min-width: 40%; font-size:13px; }
+}
